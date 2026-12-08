@@ -308,6 +308,24 @@
       "grading": {
         "mode": "off"
       }
+    },
+    {
+      "slug": "final-2",
+      "name": "final",
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "no_autograder": true,
+      "copy_about": true,
+      "copy_topics": true,
+      "template": {
+        "owner": "Seward-Classes",
+        "repo": "programming-1",
+        "branch": "main"
+      },
+      "grading": {
+        "mode": "off"
+      }
     }
   ]
 }
